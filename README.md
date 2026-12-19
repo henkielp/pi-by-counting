@@ -171,3 +171,21 @@ I’ve written more about how I came to compare the two problems in [HISTORY.md]
 - X. M. Aretxabaleta and colleagues. I used the general base $b$ notation from their [2017 preprint](https://arxiv.org/abs/1712.06698v1). Their [equation (70)](https://arxiv.org/pdf/1712.06698v1#page=21) gives the tangent approximation. I independently derived the collision clock in February 2019. My calculation remained unpublished. In 2020 they published the same expression in equation (33) of [*The Dynamics of Digits*](https://www.mdpi.com/2227-7390/8/4/509). Equation (37) gives the time from the first collision to the last.
 
 For the complete list of sources, including my Mathematica notebooks, handwritten notes and video script, see [REFERENCES.md](./REFERENCES.md).
+
+## Using Pi by Counting
+
+Suppose you’re teaching a class on elastic collisions. Can you use *The Clacking Machine*? Can you put a recording of it in a video you make for your students? What if you earn money from the video?
+
+Yes to all three.
+
+The code that runs the Exhibit and the ten instruments is covered by the [MIT License](./LICENSE). If you distribute copies of the code or a substantial portion of it, include the copyright and permission notices.
+
+I’ve made my explanations, graphs, illustrations, companion paper, historical account and the photographs of my notes available under [Creative Commons Attribution 4.0 International](./LICENSE-CC-BY.md). You can use them as they are or change them to suit your purposes. When you share them, give credit, link to the license and say what you changed, if anything.
+
+Both licenses apply to [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) as well. I can only give permission for material I have the right to license. The papers, videos and other work by people I’ve cited remain subject to their own terms.
+
+### Suggested credit
+
+> [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.0, December 18, 2026. Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI). Educational materials © 2026 Paul Henkiel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+If you changed one of the graphs, for example, add a sentence saying what you did.
