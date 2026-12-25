@@ -10,8 +10,12 @@ I license the educational materials described below under the [Creative Commons 
 
 - The explanations, original graphs, illustrations and visual demonstrations in *The Story of the Twins* and the ten instruments.
 - The companion paper, *Two Machines, One Number*.
+- My paper [*Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*](./papers/mandelbrot-cusp/Estimating_Pi_by_Counting_Iterations_Near_the_Cusp_of_the_Mandelbrot_Set_version_9_1.pdf), Version 9.1, its LaTeX manuscript, the five figures and the explanations in the [source folder](./papers/mandelbrot-cusp/source/).
+- Any rights I hold in the selection or arrangement of the data in `first_eight.csv` and `results.csv`. You are free to use the numerical results.
 - My writing in [README.md](./README.md), [HISTORY.md](./HISTORY.md) and [REFERENCES.md](./REFERENCES.md).
 - My handwritten notes and photographs of those notes as reproduced in this project.
+
+The [MIT License](./LICENSE) covers the Python programs `calculations.py` and `figures.py` that calculate the values and draw the figures for the Mandelbrot paper.
 
 Take [The Bridge](https://henkielp.github.io/pi-by-counting/#bridge) as an example. The graph you see on the screen and the explanation that goes with it are covered by CC BY 4.0. The code that calculates the numbers and draws the graph is covered by the [MIT License](./LICENSE). Both are in the same file, [index.html](./index.html). If you redistribute the whole file, follow both licenses for their respective parts.
 
@@ -26,6 +30,10 @@ Here is one way to credit the project in a video description or a handout.
 > [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.0, December 18, 2026. Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI). Educational materials © 2026 Paul Henkiel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 If, for example, you changed the colors and added labels to a graph, you could add “I changed the colors and labeled the two curves.”
+
+For the Mandelbrot paper or a figure from it, you can use the following credit.
+
+> Paul S. Henkiel, *Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*, Version 9.1, December 23, 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## License text
 

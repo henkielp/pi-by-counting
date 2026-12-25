@@ -178,9 +178,11 @@ Suppose you’re teaching a class on elastic collisions. Can you use *The Clacki
 
 Yes to all three.
 
-The code that runs the Exhibit and the ten instruments is covered by the [MIT License](./LICENSE). If you distribute copies of the code or a substantial portion of it, include the copyright and permission notices.
+The code that runs the Exhibit and the ten instruments is covered by the [MIT License](./LICENSE). The same license covers the two Python programs, `calculations.py` and `figures.py`, in the [source for my Mandelbrot paper](./papers/mandelbrot-cusp/source/). If you distribute copies of the code or a substantial portion of it, include the copyright and permission notices.
 
 I’ve made my explanations, graphs, illustrations, companion paper, historical account and the photographs of my notes available under [Creative Commons Attribution 4.0 International](./LICENSE-CC-BY.md). You can use them as they are or change them to suit your purposes. When you share them, give credit, link to the license and say what you changed, if anything.
+
+My paper [*Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*](./papers/mandelbrot-cusp/Estimating_Pi_by_Counting_Iterations_Near_the_Cusp_of_the_Mandelbrot_Set_version_9_1.pdf) (Version 9.1), its LaTeX manuscript, the five figures and the accompanying explanations are also covered by CC BY 4.0. You are free to use the numerical results. The same license applies to any rights I hold in the selection or arrangement of the data in the two CSV files.
 
 Both licenses apply to [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) as well. I can only give permission for material I have the right to license. The papers, videos and other work by people I’ve cited remain subject to their own terms.
 
@@ -189,3 +191,7 @@ Both licenses apply to [Version 1.0](https://github.com/henkielp/pi-by-counting/
 > [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.0, December 18, 2026. Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI). Educational materials © 2026 Paul Henkiel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 If you changed one of the graphs, for example, add a sentence saying what you did.
+
+For the paper, you can use the following credit.
+
+> Paul S. Henkiel, *Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*, Version 9.1, December 23, 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
