@@ -126,7 +126,7 @@ I can date my comparison from my notebooks. I don’t know who else may have mad
 
 ## My notebooks, photographs and video script
 
-These are my working records. The dates refer to the work described in each entry. A notebook can contain calculations made on several different days. I’ve listed my notebooks and video script by their original filenames. The repository includes copies of the photographs and selected handwritten pages. The notebooks and the script are in my own files.
+These are my working records. The dates refer to the work described in each entry. A notebook can contain calculations made on several different days. I’ve listed my notebooks and video script by their original filenames. I’ve included my February 12 comparison notebook here, along with copies of the photographs and selected handwritten pages. The other notebooks and the script are in my own files.
 
 ### Mathematica notebooks
 
@@ -136,7 +136,7 @@ These are my working records. The dates refer to the work described in each entr
 | January and February 2019 | `Pi IN THE MANDELBROT SET.nb` | Eleven counts at bound 6. I tried starting at ½ in January. On February 11 I plotted the tangent approximation for a start at zero. |
 | January 26 and February 11, 2019 | `Collision Times.nb` | See `In[85]` for my January attempt to fit a tangent function to the collision times. On February 11 I plotted the approximation. |
 | February 3 and 24, 2019 | `Last collision time.nb` | The function `collisionTimeLast`, the case $N=31$ and my large-$N$ estimate involving the remaining fraction of π. See Out[196]. |
-| February 12, 2019 | `Compare Collision Times with Mandelbrot Iterations.nb` | I stopped at the first value greater than or equal to 6. In the difference plot, row 157 uses iteration 156. *The Bridge* uses iteration 157. |
+| February 12, 2019 | [`Compare Collision Times with Mandelbrot Iterations.nb`](./notebooks/compare-collision-times/) | I stopped at the first value greater than or equal to 6. In the difference plot, row 157 uses iteration 156. *The Bridge* uses iteration 157. |
 | March 1, 2019 | `Compare approx to exact  last collision time.nb` | My statement about the next digit of π. Out[50] gives the remaining fraction for $N=31$. |
 | March 12, 2019 | `Compare my collision times with Two-ball non-integer paper.nb` | I used `Riffle` and `Accumulate` to put the intervals from the 2017 preprint in order and add them up. For a mass ratio of 1 to 100, all 30 nonzero collision times agree with mine to 12 decimal places. |
 

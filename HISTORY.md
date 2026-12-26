@@ -89,7 +89,7 @@ Subtract one from the other. You don’t have to evaluate either tangent.
 
 What’s left? One half.
 
-**February 12.** How close do I get to one half if I use the actual collision times and do the iterations? In *Compare Collision Times with Mandelbrot Iterations.nb* I used a stopping value of 6. I plotted the two sets of numbers together. I also plotted their difference.
+**February 12.** How close do I get to one half if I use the actual collision times and do the iterations? In [*Compare Collision Times with Mandelbrot Iterations.nb*](./notebooks/compare-collision-times/) I used a stopping value of 6. I plotted the two sets of numbers together. I also plotted their difference.
 
 If you look at my notebook and then try the same calculation in *The Bridge*, you’ll find two slightly different answers. Here’s why. In my difference plot I paired the first collision, at time zero, with the zero I started with on my calculator. In [The Bridge](https://henkielp.github.io/pi-by-counting/#bridge) I pair the first collision with the result of the first calculation.
 
