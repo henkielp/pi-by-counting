@@ -4,6 +4,8 @@
 
 **Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI)**
 
+Version 1.2 · December 25, 2026
+
 ## Introduction
 
 Estimate the value of π by counting.
@@ -20,7 +22,9 @@ Then I saw Grant Sanderson’s excellent 3Blue1Brown video [The most unexpected 
 
 The answer is they are not, but the two are very similar. Let’s see how similar.
 
-[**Start the Exhibit**](https://henkielp.github.io/pi-by-counting/#exhibit) · [All ten instruments](https://henkielp.github.io/pi-by-counting/) · [Two Machines, One Number](https://henkielp.github.io/pi-by-counting/#correspondence)
+[**Are They Twins?** (YouTube Short, 2:13)](https://www.youtube.com/shorts/ropjx5xZCLo) · [**Start the Exhibit**](https://henkielp.github.io/pi-by-counting/#exhibit) · [All ten instruments](https://henkielp.github.io/pi-by-counting/)
+
+The Short and the Exhibit show how much alike the two problems are. In [*Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/#correspondence) I explain why.
 
 You can start with either problem. If you want to follow my line of reasoning, start with the Mandelbrot set. To run the experiments offline, download [index.html](./index.html) and open it in your browser.
 
@@ -72,6 +76,10 @@ $$
 \varepsilon = 0.2501 - 0.25 = \frac{m}{M} = \frac{1}{10{,}000}.
 $$
 
+How many of the 314 collisions occur between 0.9 and 1.1 seconds? How many of the 312 calculations give me a number between 0.4 and 0.6? Include both endpoints.
+
+**295 in each case.**
+
 Let’s go about halfway through the count. When does the 157th collision occur? What number do I get the 157th time I do the calculation?
 
 | What I compared | Value |
@@ -87,7 +95,7 @@ Open [**The Bridge**](https://henkielp.github.io/pi-by-counting/#bridge). Choose
 <details>
 <summary>Where does the one half come from?</summary>
 
-I worked out an expression for the time of collision $n$. Let $L$ be the initial distance of the small ball from the wall and $V$ the initial speed of the big ball. With the first collision at time zero,
+In February 2019 I worked out an expression for the time of collision $n$. Let $L$ be the initial distance of the small ball from the wall and $V$ the initial speed of the big ball. With the first collision at time zero,
 
 $$
 t_n=\frac{L}{V}\left[1-\sqrt{\varepsilon}\cot(n\alpha)\right],
@@ -128,19 +136,35 @@ I chose to stop counting when the result first exceeded 2. What would happen if 
 
 If I stop when the number first exceeds 6, I get 314. In 2019 I stopped when I got a number greater than or equal to 6. Here I went from 5.924462 to 35.349350, so either way I get 314.
 
-Does 6 always work? Try the same calculation with $\varepsilon = 0.5$. It takes four iterations to exceed 6, and the billiard gives five collisions.
+Does 6 always work? Change 0.2501 to 0.2501001. Now $\varepsilon=0.0001001$. Use that for the mass ratio. I still get 314 clacks, but now it takes 313 iterations to pass 6.
 
 Go back to $\varepsilon = 0.0001$ in [The Counting Parabola](https://henkielp.github.io/pi-by-counting/#cusp) and change the bound from 2 to 6. The numbers you calculated up to step 312 haven’t changed.
 
-So what do the two counts have in common? For either fixed bound, as $\varepsilon$ approaches zero from above, the number of iterations multiplied by $\sqrt{\varepsilon}$ approaches π. The same is true of the number of collisions multiplied by $\sqrt{\varepsilon}$.
+So what do the two counts have in common? Choose any fixed stopping value greater than ½. As $\varepsilon$ approaches zero from above, the number of iterations multiplied by $\sqrt{\varepsilon}$ approaches π. The same is true of the number of collisions multiplied by $\sqrt{\varepsilon}$.
+
+## Why do I think of them as twins?
+
+In [Figure 1 of *Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#shift) I pair up the events by number, just as I did with collision 157 and iteration 157. Now let’s ask a different question. If I start the two machines at the same point, where does each one take me in one step?
+
+In [Figure 2](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#one-step), I subtract 1 from the time measured in units of $L/V$ and ½ from the number on my calculator. Call the result in each case $u$. This time I start both rules at the same value of $u$.
+
+Choose $u=0$. Where’s the blue dot? Right in the middle of the crimson ring. Now try $-0.4$ and then $0.4$. Watch how far each ray turns.
+
+The billiard turns the ray through the same angle every time. The calculator doesn’t. Look at the hyperbola and the parabola. Where are they hardest to tell apart? Right where most of the counting takes place.
+
+How far does the ray turn in a long run? Almost half a circle. There’s the π.
+
+[Read the paper on its own](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html) · [PDF](./papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.pdf) · [HTML file](./papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html)
+
+If you’re interested in the calculator problem by itself, I worked it out in [*Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*](./papers/mandelbrot-cusp/Estimating_Pi_by_Counting_Iterations_Near_the_Cusp_of_the_Mandelbrot_Set_version_9_1.pdf). In Appendix B I follow the angle one step at a time. I’ve included the [source files and calculations](./papers/mandelbrot-cusp/source/).
 
 ## A historical note
 
 **February 11, 2019.** I plotted a tangent approximation to the collision times in *Collision Times.nb* and one to the iterated values in *Pi IN THE MANDELBROT SET.nb*. I used different values of $\varepsilon$ in the two notebooks. What happens if I write the two approximations with the same $\varepsilon$? The tangent terms cancel when I subtract. That’s where the one half comes from.
 
-**February 12, 2019.** In my Mathematica notebook *Compare Collision Times with Mandelbrot Iterations.nb*, I plotted the two sets of numbers and subtracted them. In that difference plot I paired the first collision, at time zero, with the starting value zero. So at row 157 I was subtracting iteration 156. That gives 0.49946234. In *The Bridge* I compare collision 157 with iteration 157.
+**February 12, 2019.** In my Mathematica notebook *Compare Collision Times with Mandelbrot Iterations.nb*, I plotted the two sets of numbers and subtracted them. In that difference plot I paired the first collision, at time zero, with the starting value zero. So at row 157 I was subtracting iteration 156. With $\varepsilon=0.0001$, that gives 0.49946234. In *The Bridge* I compare collision 157 with iteration 157. That gives 0.49936206. The difference between the two answers is one step on the calculator.
 
-**February 24 and March 1, 2019.** I had another question. When does the last collision occur? I worked out an estimate involving the remaining digits of π and then looked for an example that would show the effect. For a mass ratio of $1:10^{62}$, the last collision occurs about 35.67 seconds after the first when $L/V$ is one second. You can try it in [The Last Clack](https://henkielp.github.io/pi-by-counting/#last-clack).
+**February 24 and March 1, 2019.** I had another question. When does the last collision occur? As I recall, I worked out an estimate involving the remaining digits of π and then looked for an example that would show the effect. For a mass ratio of $1:10^{62}$, the last collision occurs about 35.67 seconds after the first when $L/V$ is one second. You can try it in [The Last Clack](https://henkielp.github.io/pi-by-counting/#last-clack).
 
 **March 12, 2019.** What if I added up the time intervals between successive collisions given by Aretxabaleta and colleagues in their [2017 preprint](https://arxiv.org/abs/1712.06698v1)? I tried it for a mass ratio of 1 to 100. All 30 nonzero collision times agree with the ones I calculated from my own equation to 12 decimal places.
 
@@ -156,7 +180,11 @@ Here’s how I planned to start.
 
 **October 18, 2023.** I [went back over my calculation](https://henkielp.github.io/pi-by-counting/#last-clack/notes) of the time of the last collision and its connection with the digits of π that follow the ones obtained by counting.
 
-**2026.** I worked with Claude and ChatGPT to turn these calculations into experiments you can run yourself. The 2019 calculations, notebooks and observations are mine. Claude and ChatGPT helped with the writing, numerical checks, graphs and programming.
+**July 2026.** What curve would I have to use in place of the parabola if I wanted the calculator to turn the ray through the same angle as the billiard at each step? Claude and I worked it out. Take a look at the hyperbola in [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb). It’s the rule for going from one collision time to the next.
+
+**December 23, 2026.** I posted [*Are They Twins? Two Ways to Estimate π*](https://www.youtube.com/shorts/ropjx5xZCLo) on YouTube.
+
+The 2019 calculations, notebooks and observations are mine. Claude, ChatGPT and I compared the two rules and worked out the explanation of the shared bottleneck in [Section 6 of *Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#why). Claude and ChatGPT also helped with the writing, numerical checks, graphs and programming.
 
 I’ve written more about how I came to compare the two problems in [HISTORY.md](./HISTORY.md).
 
@@ -165,10 +193,10 @@ I’ve written more about how I came to compare the two problems in [HISTORY.md]
 - Dave Boll, [*Pi & the mandelbrot set, also DiffEQ question*](https://groups.google.com/g/sci.math/c/jHYDf-Tm0-8?hl=en), April 24, 1991. His second table gives the counts for real numbers just to the right of 0.25.
 - David Petry, [reply to Dave Boll’s *Pi and the mandelbrot set (again)*](https://groups.google.com/g/sci.math/c/Y_1R1DMUddo?hl=en), February 28, 1992. Look for his explanation of what happens near 0.5.
 - Aaron Klebanoff, [*π in the Mandelbrot Set*](https://www.doc.ic.ac.uk/~jb/teaching/jmc/pi-in-mandelbrot.pdf) (2001). Klebanoff describes Dave Boll’s 1991 observations, discusses earlier work and proves the limiting result for the real numbers used here.
-- Gregory Galperin, [*Playing Pool with π (The Number π from a Billiard Point of View)*](https://doi.org/10.1070/RD2003v008n04ABEH000252) (2003).
+- Gregory Galperin, [a two-page article in Russian](https://www.mathnet.ru/eng/mp83) (2001) and [*Playing Pool with π (The Number π from a Billiard Point of View)*](https://doi.org/10.1070/RD2003v008n04ABEH000252) (2003).
 - Dr. Holly Krieger and Brady Haran, Numberphile, [*Pi and the Mandelbrot Set*](https://www.youtube.com/watch?v=d0vY0CKYhPY) and [*Pi and Mandelbrot (extra footage)*](https://www.youtube.com/watch?v=r8Ksuc7T-VQ).
 - Grant Sanderson, 3Blue1Brown, [*The most unexpected answer to a counting puzzle*](https://www.youtube.com/watch?v=HEfHFsfGXjs), [*Why do colliding blocks compute pi?*](https://www.youtube.com/watch?v=jsYwFizhncE) and [*How colliding blocks act like a beam of light...to compute pi.*](https://www.youtube.com/watch?v=brU5yLm9DZM).
-- X. M. Aretxabaleta and colleagues. I used the general base $b$ notation from their [2017 preprint](https://arxiv.org/abs/1712.06698v1). Their [equation (70)](https://arxiv.org/pdf/1712.06698v1#page=21) gives the tangent approximation. I independently derived the collision clock in February 2019. My calculation remained unpublished. In 2020 they published the same expression in equation (33) of [*The Dynamics of Digits*](https://www.mdpi.com/2227-7390/8/4/509). Equation (37) gives the time from the first collision to the last.
+- X. M. Aretxabaleta and colleagues. I used the general base $b$ notation from their [2017 preprint](https://arxiv.org/abs/1712.06698v1). Their [equation (70)](https://arxiv.org/pdf/1712.06698v1#page=21) gives the tangent approximation. I independently derived the collision clock in February 2019. I didn’t publish it. They give the same expression in [equation (33) of their February 8, 2020 preprint](https://arxiv.org/pdf/1712.06698v2#page=13) and in equation (33) of [*The Dynamics of Digits*](https://www.mdpi.com/2227-7390/8/4/509). Equation (37) gives the time from the first collision to the last.
 
 For the complete list of sources, including my Mathematica notebooks, handwritten notes and video script, see [REFERENCES.md](./REFERENCES.md).
 
@@ -178,20 +206,22 @@ Suppose you’re teaching a class on elastic collisions. Can you use *The Clacki
 
 Yes to all three.
 
-The code that runs the Exhibit and the ten instruments is covered by the [MIT License](./LICENSE). The same license covers the two Python programs, `calculations.py` and `figures.py`, in the [source for my Mandelbrot paper](./papers/mandelbrot-cusp/source/). If you distribute copies of the code or a substantial portion of it, include the copyright and permission notices.
+The [MIT License](./LICENSE) covers the code that runs the Exhibit, the ten instruments and the interactive figures in *Two Machines, One Number*. The same license covers the two Python programs, `calculations.py` and `figures.py`, in the [source for my Mandelbrot paper](./papers/mandelbrot-cusp/source/). If you distribute copies of the code or a substantial portion of it, include the copyright and permission notices.
 
-I’ve made my explanations, graphs, illustrations, companion paper, historical account and the photographs of my notes available under [Creative Commons Attribution 4.0 International](./LICENSE-CC-BY.md). You can use them as they are or change them to suit your purposes. When you share them, give credit, link to the license and say what you changed, if anything.
+I’ve made my explanations, graphs, illustrations, companion paper, historical account and the photographs of my notes available under [Creative Commons Attribution 4.0 International](./LICENSE-CC-BY.md). This includes the text and figures in both the HTML and PDF editions of *Two Machines, One Number*. You can use them as they are or change them to suit your purposes. When you share them, give credit, link to the license and say what you changed, if anything.
 
 My paper [*Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*](./papers/mandelbrot-cusp/Estimating_Pi_by_Counting_Iterations_Near_the_Cusp_of_the_Mandelbrot_Set_version_9_1.pdf) (Version 9.1), its LaTeX manuscript, the five figures and the accompanying explanations are also covered by CC BY 4.0. You are free to use the numerical results. The same license applies to any rights I hold in the selection or arrangement of the data in the two CSV files.
 
-Both licenses apply to [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) as well. I can only give permission for material I have the right to license. The papers, videos and other work by people I’ve cited remain subject to their own terms.
+Both licenses also apply to [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) and [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1). I can only give permission for material I have the right to license. The papers, videos and other work by people I’ve cited remain subject to their own terms.
 
 ### Suggested credit
 
-> [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.0, December 18, 2026. Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI). Educational materials © 2026 Paul Henkiel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.2, December 25, 2026. Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI). Educational materials © 2026 Paul Henkiel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 If you changed one of the graphs, for example, add a sentence saying what you did.
 
-For the paper, you can use the following credit.
+If you use one of the papers, here’s how you can give credit.
 
-> Paul S. Henkiel, *Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*, Version 9.1, December 23, 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI). [*Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html). July 14, 2026. Revised December 25, 2026. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+> Paul S. Henkiel, [*Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*](./papers/mandelbrot-cusp/Estimating_Pi_by_Counting_Iterations_Near_the_Cusp_of_the_Mandelbrot_Set_version_9_1.pdf). April 3, 2025. Revised December 23, 2026 (Version 9.1). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
