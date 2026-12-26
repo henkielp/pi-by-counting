@@ -48,11 +48,13 @@ How much did I add to 0.25 on the calculator? 0.0001. Let’s make that the rati
 
 Which 295 did I count? On the calculator it’s iterations 6 through 300. In the billiard it’s collisions 10 through 304.
 
+How many numbers are on both lists? Start at 10 and count through 300. I get **291 pairs**.
+
 Do I always get the same number? Change 0.2501 to 0.26 and make the big ball 100 times as massive as the small one. Using the same intervals as before, I get 15 iterations and 16 collisions.
 
 You can do that experiment in the Exhibit today. What I wanted to do in 2019 was compare the two sets of numbers one at a time.
 
-**January 26, 2019.** In *Collision Times.nb* I was trying to fit a tangent function again. This time I was fitting it to the collision times.
+**January 26, 2019.** In *Collision Times.nb* I was trying to fit a tangent function again. This time I was fitting it to the collision times. See `In[85]`.
 
 ## February 2019. Where did the one half come from?
 
@@ -87,16 +89,18 @@ Subtract one from the other. You don’t have to evaluate either tangent.
 
 What’s left? One half.
 
-**February 12.** How close do I get to one half if I use the actual collision times and do the iterations? In *Compare Collision Times with Mandelbrot Iterations.nb* I plotted the two sets of numbers together. I also plotted their difference.
+**February 12.** How close do I get to one half if I use the actual collision times and do the iterations? In *Compare Collision Times with Mandelbrot Iterations.nb* I used a stopping value of 6. I plotted the two sets of numbers together. I also plotted their difference.
 
-If you look at my notebook and then try the same calculation in *The Bridge*, you’ll find two slightly different answers. Here’s why. In my difference plot I paired the first collision, at time zero, with the zero I started with on my calculator. In *The Bridge* I pair the first collision with the result of the first calculation.
+If you look at my notebook and then try the same calculation in *The Bridge*, you’ll find two slightly different answers. Here’s why. In my difference plot I paired the first collision, at time zero, with the zero I started with on my calculator. In [The Bridge](https://henkielp.github.io/pi-by-counting/#bridge) I pair the first collision with the result of the first calculation.
 
 | At $\varepsilon = 0.0001$, with $L/V = 1$ second | Difference, rounded |
 | :--- | ---: |
 | My 2019 plot, collision 157 and iteration 156 | 0.49946234 |
 | The Bridge, collision 157 and iteration 157 | 0.49936206 |
 
-The two approximations differ by exactly one half. The two sets of numbers I was comparing come close to doing so over much of the run.
+Subtract the second answer from the first. The collision time drops out. What’s left? $z_{157}-z_{156}$. One step on the calculator.
+
+The two approximations differ by exactly one half. The two sets of numbers I was comparing come close to doing so over much of the run for small $\varepsilon$.
 
 ## When does the last collision occur?
 
@@ -127,7 +131,9 @@ Look at what happens to the zero. At 31 it’s the first digit left over. At 32 
 
 > The last collision time depends on the N+2 digit of Pi.
 
-Counting the 3 as digit 1, the 33rd digit is the zero in the middle row. The entire fraction enters the estimate. The smaller the fraction, the longer the estimate says I’ll have to wait. For these examples the estimate is very good. If $N$ is small or the fraction is extremely close to zero, I go back to the collision clock.
+Counting the 3 as digit 1, the 33rd digit is the zero in the middle row. The entire fraction enters the estimate. The smaller the fraction, the longer the estimate says I’ll have to wait. For these three examples the estimate is very good.
+
+How good is it for $N=1$? I get 3.40 seconds. The collision clock gives 2.93. If $N$ is small or the fraction is extremely close to zero, I go back to the collision clock.
 
 ## March 2019. Two pages of my notes
 
@@ -151,11 +157,11 @@ $$
 
 In the second photograph, *1080.JPG* (11:10:37), you can see the expression for the time of collision $n$ written two ways, using the cotangent and the tangent. The writing in blue gives it in terms of $b$ and $N$.
 
-You can enlarge both photographs in *The Unfolding*. March 18 is the date I photographed the pages. The February dates come from my Mathematica notebooks.
+You can enlarge [both photographs in *The Unfolding*](https://henkielp.github.io/pi-by-counting/#unfolding/photos). I took the times from the original files. The copies in the paper don’t retain the camera metadata. March 18 is the date I photographed the pages. The February dates come from my Mathematica notebooks.
 
 ## December 2019. Where did 312 go?
 
-In my video script, `_Pi by counting.docx`, I said I would use 6 as the stopping value when I compared the two counts. My notebook stopped at the first value greater than or equal to 6. If you choose 6 in the Exhibit, it stops at the first value greater than 6. None of the examples below land exactly on 6.
+In my video script, `_Pi by counting.docx`, I said I would use 6 as the stopping value when I compared the two counts. My notebook stopped at the first value greater than or equal to 6. If you choose 6 in [The Counting Parabola](https://henkielp.github.io/pi-by-counting/#cusp), it stops at the first value greater than 6. None of the examples below land exactly on 6.
 
 Go back to the calculator. You’ve just done the calculation 312 times and you have 2.382092, rounded to six decimal places. Do it twice more. You get 5.924462 and then 35.349350. If I stop when I pass 6, I get 314.
 
@@ -163,17 +169,35 @@ That worked for all eleven powers of ten I tried, from $\varepsilon=1$ through $
 
 ## October and November 2023
 
-On October 18, 2023, I went back over the calculation of the time of the last collision. Pages 6, 8 and 9 of my handwritten notes are in *The Last Clack*.
+On October 18, 2023, I went back over the calculation of the time of the last collision. [Pages 6, 8 and 9 of my handwritten notes](https://henkielp.github.io/pi-by-counting/#last-clack/notes) are in *The Last Clack*.
 
-I remember going back to the stopping value in November 2023. Suppose I want the two counts to agree. How much latitude do I have in choosing that number? You can try this for yourself in *The Counting Parabola*. I still need to check that date against my original notebook.
+As I recall, it was in November 2023 that I went back to the stopping value. Suppose I want the two counts to agree. How much latitude do I have in choosing that number? You can try this for yourself in *The Counting Parabola*.
+
+## April 3, 2025. Back to the calculator
+
+This is the date on my paper [*Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*](./papers/mandelbrot-cusp/Estimating_Pi_by_Counting_Iterations_Near_the_Cusp_of_the_Mandelbrot_Set_version_9_1.pdf). How is it that I can estimate π by counting the number of times I square a number and add a constant?
 
 ## 2026. The Story of the Twins
 
 I worked with Claude (Anthropic) and ChatGPT (OpenAI) to turn these calculations into experiments you can run yourself. The notebooks, handwritten calculations and observations described above are mine. Claude and ChatGPT helped with the explanations, numerical checks, graphs and programming.
 
-In July I asked another question. Suppose I wanted the calculator to take the same angular step at each iteration as the billiard does at each collision. What curve would I have to use in place of the parabola? Using the angle from the unfolded billiard, Claude and I arrived at a hyperbola. It turned out to be the rule for going from one collision time to the next. You can plot it in *The Billiard Cobweb*.
+In July I asked another question. Suppose I wanted the calculator to take the same angular step at each iteration as the billiard does at each collision. What curve would I have to use in place of the parabola? Using the angle from the unfolded billiard, Claude and I arrived at a hyperbola. It turned out to be the rule for going from one collision time to the next. You can plot it in [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb).
 
-We also turned the last collision problem around. I give you the mass ratio, the number of collisions and a stopwatch reading. How many more digits of π can you determine? What happens if I give you another decimal place on the stopwatch?
+Go back to my first photograph. Put your finger where the six mirrors meet. Now look at the point I’ve labeled $O$ in [Figure 2 of *Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#one-step). It’s the same point. I’ve reversed left and right so that time increases to the right.
+
+With Claude and ChatGPT, I compared the two rules, one step at a time. The hyperbola and the parabola come closest together right where I do most of the counting. That’s the bottleneck we describe in [Section 6](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#why).
+
+We also turned the last collision problem around. I give you the mass ratio, the number of collisions and a stopwatch reading. How many more digits of π can you determine? What happens if I give you another decimal place on the stopwatch? You can try it in [The Last Clack](https://henkielp.github.io/pi-by-counting/#last-clack).
+
+**December 18.** I made [Version 1.0 of *Pi by Counting*](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) public. I included the Exhibit, the ten instruments and *Two Machines, One Number* in a single HTML file.
+
+**December 23.** Remember my instructions to myself on December 8, 2019? Start with the Mandelbrot set. When I made the Short, [*Are They Twins? Two Ways to Estimate π*](https://www.youtube.com/shorts/ropjx5xZCLo), which problem did I start with?
+
+The billiard.
+
+**December 24.** I added the calculator paper and its [source files](./papers/mandelbrot-cusp/source/) to the repository in [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1). The paper itself is Version 9.1, revised December 23.
+
+**December 25.** I revised [*Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/#correspondence) for Version 1.2. The Short and the Exhibit show how much alike the two problems are. In the paper I explain why. You can also read it [on its own](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html) or [as a PDF](./papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.pdf).
 
 ## What interested me about these two problems
 
@@ -183,7 +207,7 @@ I worked out when each collision occurred and compared those times, measured in 
 
 Then I found I could use the digits of π left over after I had finished counting to estimate when the last collision occurred.
 
-In Version 1.0 you can start with either machine. For an introduction I’d probably start with the billiard. If you’d like to follow my line of reasoning, start with the Mandelbrot set.
+In the [Exhibit](https://henkielp.github.io/pi-by-counting/#exhibit) you can start with either machine. For an introduction I’d probably start with the billiard. If you’d like to follow my line of reasoning, start with the Mandelbrot set.
 
 ## What I found out later
 
@@ -211,10 +235,12 @@ That’s why I could subtract the two approximations and get one half. To find o
 
 ## A note on attribution
 
-Gregory Galperin published [*Playing Pool with π*](https://doi.org/10.1070/RD2003v008n04ABEH000252) in 2003. Aaron Klebanoff’s [*π in the Mandelbrot Set*](https://www.doc.ic.ac.uk/~jb/teaching/jmc/pi-in-mandelbrot.pdf) (2001) describes David Boll’s 1991 observations and proves the limiting result for the real numbers I used. Klebanoff also points out that the connection with π along the real axis was known at least as early as 1980.
+Gregory Galperin described the billiard count in a [two-page article in Russian](https://www.mathnet.ru/eng/mp83) in 2001. He published [*Playing Pool with π*](https://doi.org/10.1070/RD2003v008n04ABEH000252) in English in 2003.
 
-The two counting problems had been mentioned together before I took them up. In a [January 4, 2010 MathOverflow discussion](https://mathoverflow.net/questions/9754/magic-trick-based-on-deep-mathematics), Theo Johnson-Freyd described the billiard count. Michael Lugo mentioned a Mandelbrot calculation in a comment. He used $c=-3/4+i\varepsilon$. I used $c=1/4+\varepsilon$ and compared the successive iterates with the times of the collisions.
+Aaron Klebanoff’s [*π in the Mandelbrot Set*](https://www.doc.ic.ac.uk/~jb/teaching/jmc/pi-in-mandelbrot.pdf) (2001) describes David Boll’s 1991 observations and proves the limiting result for the real numbers I used. On page 394, Klebanoff credits Gerald Edgar with pointing out that the connection with π along the real axis was known at least as early as 1980. Take a look at Figure 3 on that page. There’s the crowding near ½.
 
-In [equation (14) of their 2017 preprint](https://arxiv.org/pdf/1712.06698v1#page=8), Aretxabaleta and colleagues expressed the time of a collision as a sum of time intervals. I independently derived the collision clock in February 2019. My calculations remained unpublished. In 2020 Aretxabaleta and colleagues published the same expression in equation (33) of [*The Dynamics of Digits*](https://www.mdpi.com/2227-7390/8/4/509). Their equation (37) gives the time from the first collision to the last.
+The two counting problems had been mentioned together before I took them up. In a [January 4, 2010 MathOverflow discussion](https://mathoverflow.net/a/10658), Theo Johnson-Freyd described the billiard count. Michael Lugo mentioned a Mandelbrot calculation in a comment. He used $c=-3/4+i\varepsilon$. I used $c=1/4+\varepsilon$ and compared the successive iterates with the times of the collisions.
+
+In [equation (14) of their 2017 preprint](https://arxiv.org/pdf/1712.06698v1#page=8), Aretxabaleta and colleagues expressed the time of a collision as a sum of time intervals. I independently derived the collision clock in February 2019. I didn’t publish it. In their [second preprint](https://arxiv.org/abs/1712.06698v2), dated February 8, 2020, they give the same expression on [page 13, equation (33)](https://arxiv.org/pdf/1712.06698v2#page=13). It’s also equation (33) in their published paper, [*The Dynamics of Digits*](https://www.mdpi.com/2227-7390/8/4/509). Their equation (37) gives the time from the first collision to the last.
 
 I can tell you when I put the collision times and the Mandelbrot iterations side by side. I can show you the plot I made on February 12, 2019. I don’t know who else may have made that comparison before I did.
