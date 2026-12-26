@@ -4,7 +4,13 @@
 
 **Paul Henkiel**
 
-[My Mathematica notebook](./Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.nb) · February 12 and 24, 2019
+My Mathematica notebook · February 12 and 24, 2019
+
+- [Read the PDF](./Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.pdf)
+- [Download the original Mathematica notebook](https://raw.githubusercontent.com/henkielp/pi-by-counting/main/notebooks/compare-collision-times/Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.nb)
+- [View the notebook source on GitHub](./Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.nb)
+
+On December 26, 2026, I exported the PDF from a copy of my 2019 notebook.
 
 I wanted to know if these two problems were counting to π in the same way. So I plotted the collision times and the Mandelbrot iterations together.
 
