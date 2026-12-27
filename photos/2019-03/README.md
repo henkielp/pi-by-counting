@@ -14,13 +14,13 @@ Look just below the paragraph I highlighted in yellow. What’s that little word
 
 **or**
 
-What’s to the left of the “or”?
+I wrote my exact solution for the time of the nth collision two ways on page 21. In this photograph you can see only the one to the right of the “or.” That’s the one with the tangent.
 
-You can’t see it in the photograph. I have a scan of the whole page. On the left I wrote “my result” above an expression involving the cotangent. On the right I wrote the same result using the tangent.
+What did I write on the left?
 
-**I had the exact solution for the time of the nth collision. I’d written it two ways.**
+In my scan of the whole page you can see the words “my result” above the same solution written using the cotangent.
 
-What’s printed between the two expressions? *M. Approximate solution*. That’s the heading of the next section of their paper.
+*M. Approximate solution* is the heading of the next section of their paper. I wrote my two expressions on either side of that heading.
 
 I used $1/b^N$ on the left and $\sqrt{m/M}$ on the right. Since $M/m=b^{2N}$, they’re the same number.
 
