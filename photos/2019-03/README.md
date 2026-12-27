@@ -8,14 +8,14 @@ Thirteen photographs of my notes · March 18, 2019
 
 There’s something else I particularly like about [this photograph](./1074.JPG). You can see both expressions simultaneously.
 
-**On the foreground sheet, your approximation**
+**On the foreground sheet, my approximation**
 
 $$
 t_n\approx1+\sqrt{\frac mM}
 \tan\left(n\sqrt{\frac mM}-\frac{\pi}{2}\right)
 $$
 
-**On [page 21](https://arxiv.org/pdf/1712.06698v1#page=21) in the background, your exact expression**
+**On [page 21](https://arxiv.org/pdf/1712.06698v1#page=21) in the background, my exact expression**
 
 $$
 t_n=1+\sqrt{\frac mM}
@@ -26,7 +26,7 @@ The distinction is right there in the photograph.
 
 The authors subsequently published the equivalent exact expression in equation (33) in 2020. [mdpi.com](https://www.mdpi.com/2227-7390/8/4/509?utm_source=chatgpt.com)
 
-This is valuable historical evidence, particularly alongside your February and March 2019 Mathematica notebooks.
+This is valuable historical evidence, particularly alongside my February and March 2019 Mathematica notebooks.
 
 ## The photographs
 
