@@ -8,19 +8,35 @@ Thirteen photographs of my notes · March 18, 2019
 
 Take a look at [the first photograph](./1074.JPG). The page I’m interested in is the one I almost covered up.
 
-See the black clip? Enlarge the printed page under it. Find the paragraph I highlighted in yellow. What’s the one word I wrote just above the heading *M. Approximate solution*?
+See the black clip? Enlarge the printed page under it. That’s [page 21 of the 2017 preprint by X. M. Aretxabaleta and colleagues](https://arxiv.org/pdf/1712.06698v1#page=21).
+
+Look just below the paragraph I highlighted in yellow. What’s that little word I wrote?
 
 **or**
 
-Or what?
+What’s to the left of the “or”?
 
-That’s [page 21 of the 2017 preprint by X. M. Aretxabaleta and colleagues](https://arxiv.org/pdf/1712.06698v1#page=21). To get the time of a collision they tell you to add up the time intervals given in equations (66) and (67).
+You can’t see it in the photograph. I have a scan of the whole page. On the left I wrote “my result” above an expression involving the cotangent. On the right I wrote the same result using the tangent.
+
+**I had the exact solution for the time of the nth collision. I’d written it two ways.**
+
+What’s printed between the two expressions? *M. Approximate solution*. That’s the heading of the next section of their paper.
+
+I used $1/b^N$ on the left and $\sqrt{m/M}$ on the right. Since $M/m=b^{2N}$, they’re the same number.
+
+You can see both forms of my answer in [1080.JPG](./1080.JPG). Look at the cotangent near the top of the page and the tangent in the first red box. What did I write in between?
+
+$$
+-\cot x=\tan\left(x-\frac{\pi}{2}\right).
+$$
+
+Now go back to the paragraph I marked on page 21. The authors give the exact time of a collision as a sum of the time intervals between successive collisions. See equations (66) and (67) for those intervals.
 
 Suppose I want to know when the tenth collision occurs. I start my clock when the two balls first collide. How many time intervals do I have to add?
 
 **Nine.**
 
-Or I can put a 10 in for $n$ in the expression I wrote on their paper.
+With either form of my answer I just put 10 in for $n$.
 
 ## When does the little ball hit the wall for the fifth time?
 
@@ -44,15 +60,15 @@ What did I get for my estimate?
 
 I had the little ball hitting the wall for the fifth time more than 14 seconds *before* the two balls first collided!
 
-Go back to [1074.JPG](./1074.JPG). You can see both expressions in the same photograph. To save a little writing, let $s=\sqrt{m/M}$. With the distance and speed I chose, $t_n$ is the time in seconds.
+Go back to [1074.JPG](./1074.JPG). This time compare what I wrote on page 21 with what I wrote at the top of the sheet lying on it. To save a little writing, let $s=\sqrt{m/M}$. With the distance and speed I chose, $t_n$ is the time in seconds.
 
-On page 21, in my handwriting,
+Here’s my exact result on page 21, written using the tangent.
 
 $$
 t_n=1+s\tan\left(n\arctan s-\frac{\pi}{2}\right).
 $$
 
-On the sheet I laid on top of it,
+Here’s the approximation on the sheet in front of it.
 
 $$
 t_n\approx 1+s\tan\left(ns-\frac{\pi}{2}\right).
@@ -212,7 +228,7 @@ We got the same answer. They published it that year in [*The Dynamics of Digits*
 
 | Photograph | Time (a.m.) | What to look for |
 | --- | --- | --- |
-| [1074.JPG](./1074.JPG) | 11:09:56 | The handwritten “or” on page 21 |
+| [1074.JPG](./1074.JPG) | 11:09:56 | The “or” and my exact result on page 21 |
 | [1075.JPG](./1075.JPG) | 11:10:01 | The nearly horizontal part of the graph |
 | [1076.JPG](./1076.JPG) | 11:10:08 | My two answers for the tenth collision |
 | [1077.JPG](./1077.JPG) | 11:10:14 | The point $P$ |
