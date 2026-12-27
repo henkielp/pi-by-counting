@@ -6,37 +6,27 @@
 
 Thirteen photographs of my notes · March 18, 2019
 
-Take a look at [the first photograph](./1074.JPG). The page I’m interested in is the one I almost covered up.
+There’s something else I particularly like about [this photograph](./1074.JPG). You can see both expressions simultaneously.
 
-See the black clip? Enlarge the printed page under it. That’s [page 21 of the 2017 preprint by X. M. Aretxabaleta and colleagues](https://arxiv.org/pdf/1712.06698v1#page=21).
-
-Look just below the paragraph I highlighted in yellow. What’s that little word I wrote?
-
-**or**
-
-I wrote my exact solution for the time of the nth collision two ways on page 21. In this photograph you can see only the one to the right of the “or.” That’s the one with the tangent.
-
-What did I write on the left?
-
-In my scan of the whole page you can see the words “my result” above the same solution written using the cotangent.
-
-*M. Approximate solution* is the heading of the next section of their paper. I wrote my two expressions on either side of that heading.
-
-I used $1/b^N$ on the left and $\sqrt{m/M}$ on the right. Since $M/m=b^{2N}$, they’re the same number.
-
-You can see both forms of my answer in [1080.JPG](./1080.JPG). Look at the cotangent near the top of the page and the tangent in the first red box. What did I write in between?
+**On the foreground sheet, your approximation**
 
 $$
--\cot x=\tan\left(x-\frac{\pi}{2}\right).
+t_n\approx1+\sqrt{\frac mM}
+\tan\left(n\sqrt{\frac mM}-\frac{\pi}{2}\right)
 $$
 
-Now go back to the paragraph I marked on page 21. The authors give the exact time of a collision as a sum of the time intervals between successive collisions. See equations (66) and (67) for those intervals.
+**On [page 21](https://arxiv.org/pdf/1712.06698v1#page=21) in the background, your exact expression**
 
-Suppose I want to know when the tenth collision occurs. I start my clock when the two balls first collide. How many time intervals do I have to add?
+$$
+t_n=1+\sqrt{\frac mM}
+\tan\left(n\arctan\sqrt{\frac mM}-\frac{\pi}{2}\right)
+$$
 
-**Nine.**
+The distinction is right there in the photograph.
 
-With either form of my answer I just put 10 in for $n$.
+The authors subsequently published the equivalent exact expression in equation (33) in 2020. [mdpi.com](https://www.mdpi.com/2227-7390/8/4/509?utm_source=chatgpt.com)
+
+This is valuable historical evidence, particularly alongside your February and March 2019 Mathematica notebooks.
 
 ## When does the little ball hit the wall for the fifth time?
 
