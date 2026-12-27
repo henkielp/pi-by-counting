@@ -24,7 +24,7 @@ It takes 312 iterations. Now let me ask you a different question. Of those 312 i
 
 There is an awful lot of counting going on in the vicinity of 0.5.
 
-**January 15 and 19, 2019.** In *Pi IN THE MANDELBROT SET.nb* I used Mathematica to count the iterations. What if I started at 0.5? I tried it and plotted the results along with a tangent function.
+**January 15 and 19, 2019.** In [*Pi IN THE MANDELBROT SET.nb*](./notebooks/pi-in-the-mandelbrot-set/) I used Mathematica to count the iterations. What if I started at 0.5? I tried it and plotted the results along with a tangent function.
 
 I learned of the other way of counting to π from Grant Sanderson’s excellent 3Blue1Brown video [The most unexpected answer to a counting puzzle](https://www.youtube.com/watch?v=HEfHFsfGXjs). Here were two blocks and a wall, and all I had to do was count the collisions to get digits of π.
 
@@ -54,7 +54,7 @@ Do I always get the same number? Change 0.2501 to 0.26 and make the big ball 100
 
 You can do that experiment in the Exhibit today. What I wanted to do in 2019 was compare the two sets of numbers one at a time.
 
-**January 26, 2019.** In *Collision Times.nb* I was trying to fit a tangent function again. This time I was fitting it to the collision times. See `In[85]`.
+**January 26, 2019.** In [*Collision Times.nb*](./notebooks/collision-times/) I was trying to fit a tangent function again. This time I was fitting it to the collision times. See `In[76]` for the fit and `In[85]` for the plot of my approximation.
 
 ## February 2019. Where did the one half come from?
 
@@ -72,7 +72,7 @@ n=1,2,\ldots,n_{\max},\qquad
 n_{\max}=\left\lceil\frac{\pi}{\alpha}\right\rceil-1.
 $$
 
-**February 3.** The first input cell in *Last collision time.nb* goes back to this date. I called the function `collisionTimeLast`. I calculated the last collision time for a whole series of mass ratios. I’ll come back to that in a minute.
+**February 3.** The first input cell in [*Last collision time.nb*](./notebooks/last-collision-time/) goes back to this date. I called the function `collisionTimeLast`. I calculated the last collision time for a whole series of mass ratios. I’ll come back to that in a minute.
 
 **February 11.** I plotted a tangent approximation in each of two Mathematica notebooks. In *Collision Times.nb* I used mass ratios of 1 to 100 and 1 to 10,000. In *Pi IN THE MANDELBROT SET.nb* I started at zero and added 0.000001 to 0.25.
 
@@ -91,6 +91,10 @@ What’s left? One half.
 
 **February 12.** How close do I get to one half if I use the actual collision times and do the iterations? In [*Compare Collision Times with Mandelbrot Iterations.nb*](./notebooks/compare-collision-times/) I used a stopping value of 6. I plotted the two sets of numbers together. I also plotted their difference.
 
+How do I know when I did the subtraction? Look at the times Mathematica recorded for `In[23]` and `Out[23]`. The first recorded edit began at 3:26:43 that afternoon, Arizona time. The first entry for the plot follows about 13 seconds later.
+
+The last entry for that same plot is February 24. Mathematica kept a record of when I worked on it. It didn’t save a separate copy of the graph each time.
+
 If you look at my notebook and then try the same calculation in *The Bridge*, you’ll find two slightly different answers. Here’s why. In my difference plot I paired the first collision, at time zero, with the zero I started with on my calculator. In [The Bridge](https://henkielp.github.io/pi-by-counting/#bridge) I pair the first collision with the result of the first calculation.
 
 | At $\varepsilon = 0.0001$, with $L/V = 1$ second | Difference, rounded |
@@ -106,7 +110,7 @@ The two approximations differ by exactly one half. The two sets of numbers I was
 
 I had worked out when any particular collision occurs. Why not put $n_{\max}$ in for $n$?
 
-**February 24, 2019.** My recollection is that I worked out the following estimate first and then looked for an example that would show what it meant. My notebook *Last collision time.nb* includes a section labeled “For i = 31” and the estimate in Out[196]. I marked it “For N >>1”.
+**February 24, 2019.** My recollection is that I worked out the following estimate first and then looked for an example that would show what it meant. My notebook [*Last collision time.nb*](./notebooks/last-collision-time/) includes a section labeled “For i = 31” and the estimate in Out[196]. I marked it “For N >>1”.
 
 Make the big ball $100^N$ times as massive as the small ball. For the examples below the count gives the first $N+1$ digits of π, counting the 3. Take the digits that are left and put a decimal point in front of them. Call that number $f$.
 
@@ -127,7 +131,7 @@ Let’s look at the example I chose, $N=31$, along with $N=30$ and $N=32$. Again
 
 Look at what happens to the zero. At 31 it’s the first digit left over. At 32 I’ve counted it.
 
-**March 1, 2019.** Here’s what I wrote in *Compare approx to exact last collision time.nb*.
+**March 1, 2019.** Here’s what I wrote in [*Compare approx to exact  last collision time.nb*](./notebooks/compare-approx-to-exact-last-collision-time/).
 
 > The last collision time depends on the N+2 digit of Pi.
 
@@ -135,7 +139,7 @@ Counting the 3 as digit 1, the 33rd digit is the zero in the middle row. The ent
 
 How good is it for $N=1$? I get 3.40 seconds. The collision clock gives 2.93. If $N$ is small or the fraction is extremely close to zero, I go back to the collision clock.
 
-## March 2019. Two pages of my notes
+## March 2019. What did I write on page 21?
 
 **March 12.** I had an expression for the time of each collision. X. M. Aretxabaleta and colleagues gave expressions for the time *between* collisions in their [2017 preprint](https://arxiv.org/abs/1712.06698v1).
 
@@ -143,11 +147,17 @@ Would I get the same answers if I added up their time intervals?
 
 I tried it for a mass ratio of 1 to 100. The first collision sets the clock to zero, so I had 30 more collision times to compare. I calculated the odd and even intervals separately, used Mathematica’s `Riffle` to put them in order and `Accumulate` to add them up as I went along. Compare `Out[9]` with `Out[46]` in the notebook. All 30 times agree to 12 decimal places.
 
-You can see the comparison in *Compare my collision times with Two-ball non-integer paper.nb*. I took the notation for an arbitrary numerical base $b$, with $M/m=b^{2N}$, from their paper.
+I made the comparison in *Compare my collision times with Two-ball non-integer paper.nb*. I took the notation for an arbitrary numerical base $b$, with $M/m=b^{2N}$, from their paper.
 
-**March 18.** I took two photographs of my handwritten notes with my iPhone 4S, eight seconds apart.
+**March 18.** I took [thirteen photographs of my handwritten notes](./photos/2019-03/) with my iPhone 4S.
 
-The first photograph, *1079.JPG* (11:10:29), shows the example I worked out for a 1 kg ball and a 4 kg ball. There are six collisions. If you’ve seen Grant’s third video, [How colliding blocks act like a beam of light...to compute pi.](https://www.youtube.com/watch?v=brU5yLm9DZM), you’ll recognize the straight line and the six mirrors.
+Take a look at the [first photograph](./photos/2019-03/1074.JPG). See the sheet of paper I almost covered up? That’s [page 21 of the 2017 preprint](https://arxiv.org/pdf/1712.06698v1#page=21).
+
+On the sheet in front is my approximation. On page 21, in my handwriting, is my exact expression. Look at what’s inside the parentheses of the two tangents.
+
+I used two of the thirteen photographs in [*The Unfolding*](https://henkielp.github.io/pi-by-counting/#unfolding/photos). I took them eight seconds apart.
+
+[*1079.JPG*](./photos/2019-03/1079.JPG) (11:10:29 a.m.) shows the example I worked out for a 1 kg ball and a 4 kg ball. There are six collisions. If you’ve seen Grant’s third video, [How colliding blocks act like a beam of light...to compute pi.](https://www.youtube.com/watch?v=brU5yLm9DZM), you’ll recognize the straight line and the six mirrors.
 
 Look at the 1.25 I wrote between the first two crossings. In the coordinates of my drawing the point travels at a speed of 2. How much time elapses between the first and second collisions?
 
@@ -155,9 +165,9 @@ $$
 \frac{\text{distance}}{\text{speed}}=\frac{1.25}{2}=0.625\text{ seconds}.
 $$
 
-In the second photograph, *1080.JPG* (11:10:37), you can see the expression for the time of collision $n$ written two ways, using the cotangent and the tangent. The writing in blue gives it in terms of $b$ and $N$.
+In [*1080.JPG*](./photos/2019-03/1080.JPG) (11:10:37 a.m.) you can see the expression for the time of collision $n$ written two ways, using the cotangent and the tangent. The writing in blue gives it in terms of $b$ and $N$.
 
-You can enlarge [both photographs in *The Unfolding*](https://henkielp.github.io/pi-by-counting/#unfolding/photos). I took the times from the original files. The copies in the paper don’t retain the camera metadata. March 18 is the date I photographed the pages. The February dates come from my Mathematica notebooks.
+I took the times from the original files. The copies in the paper don’t retain the camera metadata. March 18 is the date I photographed the pages. The February dates come from my Mathematica notebooks.
 
 ## December 2019. Where did 312 go?
 
@@ -171,7 +181,25 @@ That worked for all eleven powers of ten I tried, from $\varepsilon=1$ through $
 
 On October 18, 2023, I went back over the calculation of the time of the last collision. [Pages 6, 8 and 9 of my handwritten notes](https://henkielp.github.io/pi-by-counting/#last-clack/notes) are in *The Last Clack*.
 
+**October 24, 2023.** I knew when the balls collided. What were they doing in between?
+
+Open [*A two ball billiard 2024.nb*](./notebooks/a-two-ball-billiard-2024/). Look at the velocity of the little ball in `Out[360]`. I took the absolute value of the velocity and plotted the speed in `Out[386]`.
+
+What did I put immediately below the graph?
+
+A link to the Cauchy distribution.
+
+Why did I put it there? As I recall, the graph looked to me like a Cauchy distribution. I can [date the graph and the link](./notebooks/a-two-ball-billiard-2024/#a-historical-note). I can’t tell you from the dates when the resemblance first occurred to me.
+
 As I recall, it was in November 2023 that I went back to the stopping value. Suppose I want the two counts to agree. How much latitude do I have in choosing that number? You can try this for yourself in *The Counting Parabola*.
+
+## November 27, 2024. Two tenths of a second
+
+Remember the 295 collisions between 0.9 and 1.1 seconds?
+
+Look at the interval I chose for the [close-up in `Out[183]`](./notebooks/a-two-ball-billiard-2024/#how-many-collisions-occur-in-two-tenths-of-a-second). There it is. I marked the times of the collisions in red.
+
+I don’t find the number 295 written in the notebook. We counted the red marks in the saved data in December 2026.
 
 ## April 3, 2025. Back to the calculator
 
@@ -183,11 +211,15 @@ I worked with Claude (Anthropic) and ChatGPT (OpenAI) to turn these calculations
 
 In July I asked another question. Suppose I wanted the calculator to take the same angular step at each iteration as the billiard does at each collision. What curve would I have to use in place of the parabola? Using the angle from the unfolded billiard, Claude and I arrived at a hyperbola. It turned out to be the rule for going from one collision time to the next. You can plot it in [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb).
 
-Go back to my first photograph. Put your finger where the six mirrors meet. Now look at the point I’ve labeled $O$ in [Figure 2 of *Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#one-step). It’s the same point. I’ve reversed left and right so that time increases to the right.
+Go back to [my drawing in 1079.JPG](./photos/2019-03/1079.JPG). Put your finger where the six mirrors meet. Now look at the point I’ve labeled $O$ in [Figure 2 of *Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#one-step). It’s the same point. I’ve reversed left and right so that time increases to the right.
 
 With Claude and ChatGPT, I compared the two rules, one step at a time. The hyperbola and the parabola come closest together right where I do most of the counting. That’s the bottleneck we describe in [Section 6](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#why).
 
 We also turned the last collision problem around. I give you the mass ratio, the number of collisions and a stopwatch reading. How many more digits of π can you determine? What happens if I give you another decimal place on the stopwatch? You can try it in [The Last Clack](https://henkielp.github.io/pi-by-counting/#last-clack).
+
+How close was I when I thought I recognized a Cauchy distribution? In [The Velocity Circle](https://henkielp.github.io/pi-by-counting/#velocity), turn on **Speed** and **Envelope**. The dashed curve gives the speed of the little ball each time it hits the wall.
+
+Square the function that gives me the dashed curve. There’s the shape I thought I recognized. In physics I’d call it a Lorentzian. Extend it over the whole real line and scale it so the area under it is one. Now I have the Cauchy probability density.
 
 **December 18.** I made [Version 1.0 of *Pi by Counting*](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) public. I included the Exhibit, the ten instruments and *Two Machines, One Number* in a single HTML file.
 
@@ -198,6 +230,8 @@ The billiard.
 **December 24.** I added the calculator paper and its [source files](./papers/mandelbrot-cusp/source/) to the repository in [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1). The paper itself is Version 9.1, revised December 23.
 
 **December 25.** I revised [*Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/#correspondence) for Version 1.2. The Short and the Exhibit show how much alike the two problems are. In the paper I explain why. You can also read it [on its own](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html) or [as a PDF](./papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.pdf).
+
+**December 26.** For Version 1.3 I added [six of my Mathematica notebooks](./notebooks/) and [all thirteen photographs I took on March 18, 2019](./photos/2019-03/). I’ve included an introduction to each notebook and a PDF so you can read it without Mathematica.
 
 ## What interested me about these two problems
 
@@ -243,4 +277,4 @@ The two counting problems had been mentioned together before I took them up. In 
 
 In [equation (14) of their 2017 preprint](https://arxiv.org/pdf/1712.06698v1#page=8), Aretxabaleta and colleagues expressed the time of a collision as a sum of time intervals. I independently derived the collision clock in February 2019. I didn’t publish it. In their [second preprint](https://arxiv.org/abs/1712.06698v2), dated February 8, 2020, they give the same expression on [page 13, equation (33)](https://arxiv.org/pdf/1712.06698v2#page=13). It’s also equation (33) in their published paper, [*The Dynamics of Digits*](https://www.mdpi.com/2227-7390/8/4/509). Their equation (37) gives the time from the first collision to the last.
 
-I can tell you when I put the collision times and the Mandelbrot iterations side by side. I can show you the plot I made on February 12, 2019. I don’t know who else may have made that comparison before I did.
+I can tell you when I put the collision times and the Mandelbrot iterations side by side. I was doing the subtraction on February 12, 2019. I don’t know who else may have made that comparison before I did.
