@@ -6,8 +6,8 @@
 
 My Mathematica notebook · February 12 and 24, 2019
 
-- [Read the PDF](./Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.pdf)
-- [Download the original Mathematica notebook](https://raw.githubusercontent.com/henkielp/pi-by-counting/main/notebooks/compare-collision-times/Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.nb)
+- [Read the PDF](https://henkielp.github.io/pi-by-counting/notebooks/compare-collision-times/Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.pdf)
+- [Download the original Mathematica notebook](https://henkielp.github.io/pi-by-counting/notebooks/compare-collision-times/Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.nb)
 - [View the notebook source on GitHub](./Compare%20Collision%20Times%20with%20Mandelbrot%20Iterations.nb)
 
 On December 26, 2026, I exported the PDF from a copy of my 2019 notebook.
