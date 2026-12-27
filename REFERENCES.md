@@ -6,7 +6,7 @@
 
 I learned about the Mandelbrot problem first. When I saw the colliding blocks, I wanted to know whether the two problems were counting to π in the same way. If you’d like to follow my line of reasoning, start with the two Numberphile videos.
 
-If you’re looking for my Short or either of my papers, see [Pi by Counting, Version 1.2](#pi-by-counting-version-12).
+If you’re looking for my Short or either of my papers, see [Pi by Counting, Version 1.3](#pi-by-counting-version-13).
 
 ## The five videos
 
@@ -126,19 +126,22 @@ I can date my comparison from my notebooks. I don’t know who else may have mad
 
 ## My notebooks, photographs and video script
 
-These are my working records. The dates refer to the work described in each entry. A notebook can contain calculations made on several different days. I’ve listed my notebooks and video script by their original filenames. I’ve included my February 12 comparison notebook here, along with copies of the photographs and selected handwritten pages. The other notebooks and the script are in my own files.
+These are my working records. The dates refer to the work described in each entry. A notebook can contain calculations made on several different days. I’ve listed my notebooks and video script by their original filenames.
+
+I’ve included [six of my Mathematica notebooks](./notebooks/). Follow any of the six links in the table and you’ll find my introduction, the notebook and a PDF. I’ve kept `Cobweb.nb`, my March 12 comparison notebook and the video script in my own files.
 
 ### Mathematica notebooks
 
 | When | Notebook | What to look for |
 | :--- | :--- | :--- |
 | October 2017 and January 2019 | `Cobweb.nb` | The logistic map and the construction of a cobweb diagram. I adapted this demonstration in January 2019. *The Mandelbrot Staircase* also credits my demonstration *Iterating a function graphically*. |
-| January and February 2019 | `Pi IN THE MANDELBROT SET.nb` | Eleven counts at bound 6. I tried starting at ½ in January. On February 11 I plotted the tangent approximation for a start at zero. |
-| January 26 and February 11, 2019 | `Collision Times.nb` | See `In[85]` for my January attempt to fit a tangent function to the collision times. On February 11 I plotted the approximation. |
-| February 3 and 24, 2019 | `Last collision time.nb` | The function `collisionTimeLast`, the case $N=31$ and my large-$N$ estimate involving the remaining fraction of π. See Out[196]. |
-| February 12, 2019 | [`Compare Collision Times with Mandelbrot Iterations.nb`](./notebooks/compare-collision-times/) | I stopped at the first value greater than or equal to 6. In the difference plot, row 157 uses iteration 156. *The Bridge* uses iteration 157. |
-| March 1, 2019 | `Compare approx to exact  last collision time.nb` | My statement about the next digit of π. Out[50] gives the remaining fraction for $N=31$. |
+| January and February 2019 | [`Pi IN THE MANDELBROT SET.nb`](./notebooks/pi-in-the-mandelbrot-set/) | Eleven counts at bound 6. I tried starting at ½ in January. On February 11 I plotted the tangent approximation for a start at zero. |
+| January 26 and February 11, 2019 | [`Collision Times.nb`](./notebooks/collision-times/) | See `In[76]` for my attempt to fit a tangent function and `In[85]` for the plot of my approximation. On February 11 I plotted the collision times and the approximation together. See `Out[114]` and `Out[115]`. |
+| February 3 and 24, 2019 | [`Last collision time.nb`](./notebooks/last-collision-time/) | The function `collisionTimeLast`, the case $N=31$ and my large-$N$ estimate involving the remaining fraction of π. See Out[196]. |
+| February 12 and 24, 2019 | [`Compare Collision Times with Mandelbrot Iterations.nb`](./notebooks/compare-collision-times/) | I stopped at the first value greater than or equal to 6. In my difference plot, `Out[23]`, row 157 uses iteration 156. *The Bridge* uses iteration 157. The last entry for the plot is February 24. |
+| March 1, 2019 | [`Compare approx to exact  last collision time.nb`](./notebooks/compare-approx-to-exact-last-collision-time/) | My statement about the next digit of π. Out[50] gives the remaining fraction for $N=31$. |
 | March 12, 2019 | `Compare my collision times with Two-ball non-integer paper.nb` | I used `Riffle` and `Accumulate` to put the intervals from the 2017 preprint in order and add them up. For a mass ratio of 1 to 100, all 30 nonzero collision times agree with mine to 12 decimal places. |
+| October 2023 and November 2024 | [`A two ball billiard 2024.nb`](./notebooks/a-two-ball-billiard-2024/) | Look at the velocity graph in `Out[360]`, the speed graph in `Out[386]` and the link just below it. In `Out[183]` I marked the collision times between 0.9 and 1.1 seconds in red. |
 
 ### What do the remaining digits have to do with the last collision?
 
@@ -157,18 +160,28 @@ The remaining fraction is $f=0.0288419716\ldots$. If $L/V$ is one second, the es
 
 ### Original documents
 
-- **March 18, 2019.** [Two iPhone photographs in *The Unfolding*](https://henkielp.github.io/pi-by-counting/#unfolding/photos). `1079.JPG` (11:10:29) shows the six crossings for a 1 kg ball and a 4 kg ball. `1080.JPG` (11:10:37) shows the collision clock in two forms and the base $b$ notation. The times come from the original files. The copies in *Two Machines, One Number* don’t retain the camera metadata.
+- **March 18, 2019.** [Thirteen photographs of my handwritten notes](./photos/2019-03/), taken with my iPhone 4S. In [`1074.JPG`](./photos/2019-03/1074.JPG) look at [page 21 of the 2017 preprint](https://arxiv.org/pdf/1712.06698v1#page=21) in the background. You can see my exact expression there and my approximation on the sheet in front. I used [`1079.JPG`](./photos/2019-03/1079.JPG) and [`1080.JPG`](./photos/2019-03/1080.JPG) in [*The Unfolding*](https://henkielp.github.io/pi-by-counting/#unfolding/photos). March 18 is the date I took the photographs.
 - **December 8, 2019.** `_Pi by counting.docx`, my draft for a video. This is where I wrote, “The question I had, are these two problems counting to pi in the same way?”
 - **October 18, 2023.** Handwritten revision of the calculation. Page 3 returns to the six crossings in *The Unfolding*. [Pages 6, 8 and 9 in *The Last Clack*](https://henkielp.github.io/pi-by-counting/#last-clack/notes) follow the calculation from the collision clock to the estimate involving the remaining digits of π.
+
+### What can I date from the notebook?
+
+When did I notice the resemblance to a Cauchy distribution? Our project notes gave November 27, 2024. What did I plot that day?
+
+Look at `Out[183]`. That’s the close-up of the positions of the two balls between 0.9 and 1.1 seconds.
+
+Now look at the [dates Mathematica recorded](./notebooks/a-two-ball-billiard-2024/#a-historical-note) for the speed graph, `Out[386]`, and the link to the Cauchy distribution, `Out[399]`. Both are **October 24, 2023**. The last entries are about 26 minutes apart.
+
+I can date the graph and the link. I can’t tell you from those dates when the resemblance first occurred to me. I don’t find a derivation of the Cauchy density in that notebook.
 
 ### Dates I still want to check
 
 - **November 2023.** As I recall, this is when I investigated the interval of stopping values for which the two counts agree.
-- **November 27, 2024, and July 2026.** My project notes date the observation of the speed profile to November 2024 and the analysis of its shape and wall contacts to July 2026. *The Velocity Circle* and *The Flyby* identify the notebook review, independent Mathematica check and literature review as pending.
+- **July 2026.** According to our project notes, this is when we worked out the shape of the smooth curve and checked it against the speeds at the wall.
 
-## Pi by Counting, Version 1.2
+## Pi by Counting, Version 1.3
 
-**Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI).** [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.2, December 25, 2026. The [Exhibit, *The Story of the Twins*](https://henkielp.github.io/pi-by-counting/#exhibit), the ten instruments and the revised companion paper are in [one HTML file](./index.html).
+**Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI).** [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.3. The [Exhibit, *The Story of the Twins*](https://henkielp.github.io/pi-by-counting/#exhibit), the ten instruments and the revised companion paper are in [one HTML file](./index.html).
 
 ### The Short
 
@@ -190,7 +203,7 @@ In [Appendix A, equation (4)](https://henkielp.github.io/pi-by-counting/papers/m
 
 ### Who did what?
 
-The 2019 calculations, observations and notebooks are mine. In July 2026 I asked what curve would give the calculator the same angular step as the billiard. Claude and I worked out the equation of the hyperbola in [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb). Together with ChatGPT, we compared the two rules and worked out the explanation of the shared bottleneck in Section 6 of *Two Machines, One Number*.
+I wrote the six Mathematica notebooks, made the calculations and took the photographs of my notes. In July 2026 I asked what curve would give the calculator the same angular step as the billiard. Claude and I worked out the equation of the hyperbola in [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb). Together with ChatGPT, we compared the two rules and worked out the explanation of the shared bottleneck in Section 6 of *Two Machines, One Number*.
 
 Claude helped with the writing, numerical checks and instrument code. ChatGPT helped me check the chronology and calculations, revise the explanations, prepare the figures and combine the instruments.
 
@@ -212,7 +225,7 @@ We checked the counts, the numbers in the two bands, the paired differences, the
 
 For the story behind the calculations, see [HISTORY.md](./HISTORY.md). The [README](./README.md) gives examples and explains how to use the material in your own work.
 
-I included the original Exhibit in [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) and added the [Mandelbrot paper and its source files](https://github.com/henkielp/pi-by-counting/tree/v1.1/papers/mandelbrot-cusp) in [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1).
+I included the original Exhibit in [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) and added the [Mandelbrot paper and its source files](https://github.com/henkielp/pi-by-counting/tree/v1.1/papers/mandelbrot-cusp) in [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1). I revised *Two Machines, One Number* in [Version 1.2](https://github.com/henkielp/pi-by-counting/releases/tag/v1.2). In Version 1.3 I’ve included [my notebooks and the thirteen photographs](#my-notebooks-photographs-and-video-script).
 
 To run the experiments offline, download [index.html](./index.html) and open it in a browser. The standalone HTML edition of *Two Machines, One Number* also works offline. Its links to the instruments open the website. The videos and outside sources require an internet connection.
 
