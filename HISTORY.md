@@ -233,6 +233,16 @@ The billiard.
 
 **December 26.** For Version 1.3 I added [six of my Mathematica notebooks](./notebooks/) and [all thirteen photographs I took on March 18, 2019](./photos/2019-03/). I’ve included an introduction to each notebook and a PDF so you can read it without Mathematica.
 
+**December 29.** For Version 1.4 I revised [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb). Here’s another way of putting the question I asked in July.
+
+**What shape of a curve will give the exact digits of π?**
+
+For a mass ratio of 10,000 to 1, I knew the billiard gave me 314 clacks. Could I get all 314 by going from one collision time to the next?
+
+Yes. The first collision occurs at time zero. Subtract ½ and the starting point is −½, off the left side of the graph. From there the hyperbola gives me the collisions one at a time.
+
+In the Cobweb I put the second collision at zero so I can start both staircases at the same point. Does it make any difference where I start? Open **How close are the two counts?** and try $\varepsilon = 0.25$.
+
 ## What interested me about these two problems
 
 I knew I could estimate π by counting. What I wanted to know was how much the two problems had in common *while I was doing the counting*.

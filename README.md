@@ -4,7 +4,7 @@
 
 **Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI)**
 
-Version 1.3 · [Six Mathematica notebooks](#my-mathematica-notebooks) · [Thirteen photographs of my notes](./photos/2019-03/)
+Version 1.4 · [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb) · [Six Mathematica notebooks](#my-mathematica-notebooks) · [Thirteen photographs of my notes](./photos/2019-03/)
 
 ## Introduction
 
@@ -142,6 +142,24 @@ Go back to $\varepsilon = 0.0001$ in [The Counting Parabola](https://henkielp.gi
 
 So what do the two counts have in common? Choose any fixed stopping value greater than ½. As $\varepsilon$ approaches zero from above, the number of iterations multiplied by $\sqrt{\varepsilon}$ approaches π. The same is true of the number of collisions multiplied by $\sqrt{\varepsilon}$.
 
+## What curve do I get for the billiard?
+
+Give me the time of one collision. When will the next one occur?
+
+I measure time in units of $L/V$, one second in this example. I subtract ½ from each collision time and plot each result against the one before it. There’s the blue hyperbola in [**The Billiard Cobweb**](https://henkielp.github.io/pi-by-counting/#billiard-cobweb).
+
+Plot each number I get on my calculator against the one before it. There’s the crimson parabola.
+
+Choose $\varepsilon = 0.0001$. Start both staircases at zero. How many steps do I get?
+
+**312 in each case.**
+
+What happened to the 314 clacks? I shifted the start of the billiard slightly so that the second collision lands at zero on the graph. The first step takes me to collision 3. The last one takes me to collision 314.
+
+Of those 312 billiard steps, 295 land in the gold band between 0.4 and 0.6. Put any one of those 295 numbers into both rules. How far apart are the answers? Less than 0.0011.
+
+Now choose $\varepsilon = 0.01$. Do the two staircases still take the same number of steps?
+
 ## Why do I think of them as twins?
 
 In [Figure 1 of *Two Machines, One Number*](https://henkielp.github.io/pi-by-counting/papers/two-machines-one-number/Two_Machines_One_Number_Revised_2026-12-25.html#shift) I pair up the events by number, just as I did with collision 157 and iteration 157. Now let’s ask a different question. If I start the two machines at the same point, where does each one take me in one step?
@@ -256,11 +274,11 @@ I’ve made my explanations, graphs, illustrations, companion paper, historical 
 
 My paper [*Estimating π by Counting Iterations Near the Cusp of the Mandelbrot Set*](./papers/mandelbrot-cusp/Estimating_Pi_by_Counting_Iterations_Near_the_Cusp_of_the_Mandelbrot_Set_version_9_1.pdf) (Version 9.1), its LaTeX manuscript, the five figures and the accompanying explanations are also covered by CC BY 4.0. You are free to use the numerical results. The same license applies to any rights I hold in the selection or arrangement of the data in the two CSV files.
 
-Both licenses also apply to [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0), [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1) and [Version 1.2](https://github.com/henkielp/pi-by-counting/releases/tag/v1.2). I can only give permission for material I have the right to license. The papers, videos and other work by people I’ve cited remain subject to their own terms.
+Both licenses also apply to [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0), [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1), [Version 1.2](https://github.com/henkielp/pi-by-counting/releases/tag/v1.2) and [Version 1.3](https://github.com/henkielp/pi-by-counting/releases/tag/v1.3). I can only give permission for material I have the right to license. The papers, videos and other work by people I’ve cited remain subject to their own terms.
 
 ### Suggested credit
 
-> [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.3. Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI). Educational materials © 2026 Paul Henkiel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.4. Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI). Educational materials © 2026 Paul Henkiel, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 If you changed one of the graphs, for example, add a sentence saying what you did.
 
