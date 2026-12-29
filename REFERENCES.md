@@ -6,7 +6,7 @@
 
 I learned about the Mandelbrot problem first. When I saw the colliding blocks, I wanted to know whether the two problems were counting to π in the same way. If you’d like to follow my line of reasoning, start with the two Numberphile videos.
 
-If you’re looking for my Short or either of my papers, see [Pi by Counting, Version 1.3](#pi-by-counting-version-13).
+If you’re looking for my Short or either of my papers, see [Pi by Counting, Version 1.4](#pi-by-counting-version-14).
 
 ## The five videos
 
@@ -35,6 +35,14 @@ Klebanoff shows both of Dave Boll’s approaches to the Mandelbrot set in Figure
 
 - Y. Pomeau and P. Manneville (1980). [*Intermittent Transition to Turbulence in Dissipative Dynamical Systems*](https://doi.org/10.1007/BF01197757). *Communications in Mathematical Physics* 74, 189 to 197.
 - J. Guckenheimer and P. Holmes (1983). [*Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields*](https://doi.org/10.1007/978-1-4612-1140-2). Applied Mathematical Sciences, volume 42. Springer. See Section 6.8.
+
+**Heinz-Otto Peitgen, Hartmut Jürgens and Dietmar Saupe (2004).** *Chaos and Fractals*, 2nd edition. Springer. [Chapter 14, *The Mandelbrot Set: Ordering the Julia Sets*](https://link.springer.com/chapter/10.1007/0-387-21823-8_15), Section 14.2, pages 801 to 804.
+
+Take a look at Figure 14.14. There’s the staircase. The authors use a continuous approximation to explain why the number of iterations multiplied by $\sqrt{\varepsilon}$ approaches π.
+
+**Steven H. Strogatz.** [*Nonlinear Dynamics and Chaos*](https://books.google.com/books?id=1kpnDwAAQBAJ), 2nd edition. CRC Press, 2018. Section 4.3, page 102, equation (4).
+
+How long does it take to get through a bottleneck? Replace Strogatz’s $r$ by $\varepsilon$ and his estimate for the time is $\pi/\sqrt{\varepsilon}$. In [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb) I count steps. What happens to the size of a step as the curve gets close to the diagonal?
 
 **Christian Kuehn (2009).** [*Scaling of Saddle-Node Bifurcations: Degeneracies and Rapid Quantitative Changes*](https://arxiv.org/abs/0807.1546). *Journal of Physics A: Mathematical and Theoretical* 42(4), 045101. [DOI](https://doi.org/10.1088/1751-8113/42/4/045101).
 
@@ -179,9 +187,9 @@ I can date the graph and the link. I can’t tell you from those dates when the 
 - **November 2023.** As I recall, this is when I investigated the interval of stopping values for which the two counts agree.
 - **July 2026.** According to our project notes, this is when we worked out the shape of the smooth curve and checked it against the speeds at the wall.
 
-## Pi by Counting, Version 1.3
+## Pi by Counting, Version 1.4
 
-**Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI).** [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.3. The [Exhibit, *The Story of the Twins*](https://henkielp.github.io/pi-by-counting/#exhibit), the ten instruments and the revised companion paper are in [one HTML file](./index.html).
+**Paul Henkiel, with Claude (Anthropic) and ChatGPT (OpenAI).** [*Pi by Counting*](https://henkielp.github.io/pi-by-counting/), Version 1.4. The [Exhibit, *The Story of the Twins*](https://henkielp.github.io/pi-by-counting/#exhibit), the ten instruments and the revised companion paper are in [one HTML file](./index.html).
 
 ### The Short
 
@@ -225,7 +233,7 @@ We checked the counts, the numbers in the two bands, the paired differences, the
 
 For the story behind the calculations, see [HISTORY.md](./HISTORY.md). The [README](./README.md) gives examples and explains how to use the material in your own work.
 
-I included the original Exhibit in [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) and added the [Mandelbrot paper and its source files](https://github.com/henkielp/pi-by-counting/tree/v1.1/papers/mandelbrot-cusp) in [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1). I revised *Two Machines, One Number* in [Version 1.2](https://github.com/henkielp/pi-by-counting/releases/tag/v1.2). In Version 1.3 I’ve included [my notebooks and the thirteen photographs](#my-notebooks-photographs-and-video-script).
+I included the original Exhibit in [Version 1.0](https://github.com/henkielp/pi-by-counting/releases/tag/v1.0) and added the [Mandelbrot paper and its source files](https://github.com/henkielp/pi-by-counting/tree/v1.1/papers/mandelbrot-cusp) in [Version 1.1](https://github.com/henkielp/pi-by-counting/releases/tag/v1.1). I revised *Two Machines, One Number* in [Version 1.2](https://github.com/henkielp/pi-by-counting/releases/tag/v1.2). In [Version 1.3](https://github.com/henkielp/pi-by-counting/releases/tag/v1.3) I added [my notebooks and the thirteen photographs](#my-notebooks-photographs-and-video-script). For Version 1.4 I revised [The Billiard Cobweb](https://henkielp.github.io/pi-by-counting/#billiard-cobweb).
 
 To run the experiments offline, download [index.html](./index.html) and open it in a browser. The standalone HTML edition of *Two Machines, One Number* also works offline. Its links to the instruments open the website. The videos and outside sources require an internet connection.
 
